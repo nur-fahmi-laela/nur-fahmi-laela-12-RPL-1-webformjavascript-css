@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rumah Sakit</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <style>
+    /* Styling Form */
+    #gatau {
+      max-width: 600px;
+      margin: 30px auto;
+      background-color: #ffffff;
+      border-left: 6px solid #6c63ff;
+      padding: 20px 30px;
+      border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      color: #333;
+    }
+
+    #gatau h2 {
+      margin-top: 0;
+      color: #6c63ff;
+      font-size: 20px;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 10px;
+    }
+
+    #gatau p {
+      margin: 8px 0;
+      line-height: 1.5;
+    }
+
+    /* Styling Navbar */
+    .navbar {
+      background-color: #333;
+      padding: 10px;
+      color: white;
+    }
+
+    .navbar-logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: white;
+    }
+
+    .navbar-nav a {
+      color: white;
+      padding: 10px;
+      text-decoration: none;
+      margin-right: 10px;
+    }
+
+    .tombol {
+      background-color: #6c63ff;
+      color: white;
+      border-radius: 5px;
+      padding: 10px;
+      text-decoration: none;
+    }
+
+    .tombol:hover {
+      background-color: #574bdb;
+    }
+  </style>
+
+   <link rel="stylesheet" href="dia 1.css">
+   
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="#" class="navbar-logo">Rumah Sakit</a>
+    <div class="navbar-nav">
+      <a href="Home.html">Home</a>
+      <a href="Tentang Kami.html">Tentang Kami</a>
+      <a class="tombol" href="Layanan.html">Layanan</a>
+      <a href="Kontak.html">Kontak</a>
+      <a href="Raisya.html">Biodata</a>
+    </div>
+  </nav>
+
+  <!-- Formulir -->
+  <div class="Formulir">
+  <h1 style="text-transform: uppercase; text-align:center;">Formulir Pendaftaran Pasien</h1>
+
+ <script>
+var yakin = confirm("Apakah Kamu Yakin Ingin Membuka Form di page Ini?");
+if (yakin) {
+alert('Bikin Form Sendiri y');
+} else {
+window.location = "https://www.detik.com";
+}
+</script>
+
+  <form id="FormSaya">
+    <!-- Nama Lengkap -->
+    <label>Nama Lengkap :</label><br>
+    <input type="text" id="nama" required /><br><br>
+
+    <!-- Keluhan -->
+    <label>Keluhan :</label><br>
+    <input type="text" id="sakit" required /><br><br>
+
+    <!-- Umur -->
+    <label>Umur :</label><br>
+    <input type="text" id="umur" required /><br><br>
+
+    <!-- Golongan Darah -->
+    <label>Golongan Darah :</label><br>
+    <input type="text" id="golongan" required /><br><br>
+
+    <!-- Alamat -->
+    <label>Alamat :</label><br>
+    <input type="text" id="alm" required /><br><br>
+
+    <!-- No Telepon -->
+    <label>No. Telepon :</label><br>
+    <input type="text" id="notlp" required /><br><br>
+
+    <!-- Jenis Kelamin -->
+    <label>Jenis Kelamin :</label><br>
+    <input type="text" id="jenkel" required /><br><br>
+
+    <!-- NIK -->
+    <label>NIK :</label><br>
+    <input type="text" id="nik" required /><br><br>
+
+    <p><button type="submit">Kirim</button></p>
+  </form>
+</div>
+
+<!-- Hasil Output -->
+<div id="gatau" style="display:none;"></div>
+
+<script>
+  const form = document.getElementById("FormSaya");
+  const hasil = document.getElementById("gatau");
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const nama = document.getElementById("nama").value;
+    const sakit = document.getElementById("sakit").value;
+    const umur = document.getElementById("umur").value;
+    const golongan = document.getElementById("golongan").value;
+    const alm = document.getElementById("alm").value;
+    const notlp = document.getElementById("notlp").value;
+    const jenkel = document.getElementById("jenkel").value;
+    const nik = document.getElementById("nik").value;
+
+    hasil.style.display = "block";
+    hasil.innerHTML = `
+      <h2>DATA PRIBADI</h2>
+      <p><b>Nama Lengkap:</b> ${nama}</p>
+      <p><b>Keluhan:</b> ${sakit}</p>
+      <p><b>Umur:</b> ${umur}</p>
+      <p><b>Golongan Darah:</b> ${golongan}</p>
+      <p><b>Alamat:</b> ${alm}</p>
+      <p><b>No. Telepon:</b> ${notlp}</p>
+      <p><b>Jenis Kelamin:</b> ${jenkel}</p>
+      <p><b>NIK:</b> ${nik}</p>
+    `;
+  });
+</script>
+
+</body>
+
+</html>
